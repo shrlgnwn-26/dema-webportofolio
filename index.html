@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dewan Eksekutif Mahasiswa - UPS Bekasi</title>
+    
+    <link rel="icon" type="image/png" href="img/Logokampus.png">
+    
+    <!-- Bootstrap 5.3 & FontAwesome -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    
+    <!-- Google Fonts -->
+    <link class="m-0" rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+
+</head>
+<body>
+
+    <!-- NAVBAR -->
+   <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm navbar-custom">
+    <div class="container">
+        <a class="navbar-brand fw-bold fs-4 d-flex align-items-center" href="#">
+            <img src="img/Logokampus.png" alt="Logo DEMA" class="me-2 rounded-circle border border-warning border-2">
+            PROFIL DEMA
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-2">
+                    <li class="nav-item"><a class="nav-link px-3" href="#tentang">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#divisi">Divisi & Anggota</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#galeri">Galeri Acara</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#pencapaian">Pencapaian</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<header class="hero-section text-center shadow-sm d-flex align-items-center" style="position: relative; overflow: hidden;">
+    <div class="container position-relative" style="z-index: 2;">
+        
+        <div class="mb-5" data-aos="zoom-in" data-aos-delay="100">
+            <div class="hero-logo-wrapper">
+                <img src="img/Logokampus.png" 
+                     alt="Logo Besar DEMA UPS" 
+                     class="hero-logo-custom img-fluid">
+            </div>
+        </div>
+
+        <h1 class="display-4 fw-bold mb-1 text-white" data-aos="zoom-in" data-aos-delay="300" style="letter-spacing: 1px; text-shadow: 0 2px 10px rgba(0,0,0,0.5);">Dewan Eksekutif Mahasiswa</h1>
+        <h2 class="h2 fw-normal text-warning mb-4" data-aos="zoom-in" data-aos-delay="500" style="letter-spacing: 2px;">Universitas Panca Sakti Bekasi Kampus B</h2>
+        
+        <div class="lead mb-5 fs-4" style="height: 40px; color: #e1e7f0;" data-aos="fade-up" data-aos-delay="700">
+            <span id="typing-text"></span>
+        </div>
+        
+        <div data-aos="fade-up" data-aos-delay="900">
+            <a href="#divisi" class="btn btn-warning btn-lg fw-bold px-5 py-3 shadow btn-3d text-dark" style="border-radius: 30px; transition: all 0.3s;">Jelajahi Struktur & Proker</a>
+        </div>
+    </div>
+</header>
+
+<section id="tentang" class="container my-5 py-5">
+    <div class="row align-items-stretch">
+        <div class="col-lg-6 mb-4" data-aos="fade-right" data-aos-duration="1000">
+            <div class="card card-3d shadow p-4 h-100 bg-white border-start border-primary border-5">
+                <h2 class="fw-bold text-primary mb-3"><i class="fa-solid fa-university me-2"></i>Tentang DEMA</h2>
+                <p class="text-muted" style="font-size: 1.05rem; line-height: 1.8; text-align: justify;">
+                    DEMA (Dewan Eksekutif Mahasiswa) adalah organisasi mahasiswa yang bertugas sebagai lembaga eksekutif tertinggi perwakilan mahasiswa di tingkat universitas. DEMA berperan aktif sebagai agen perubahan (agent of change), pengawas sosial (social control), fasilitator aspirasi, serta pembangun integritas karakter di lingkungan Universitas Panca Sakti.
+                </p>
+            </div>
+        </div>
+        
+        <div class="col-lg-6 mb-4" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+            <div class="card card-3d shadow p-4 text-white h-100 d-flex flex-column justify-content-center" style="background: linear-gradient(135deg, #112240 0%, #0b132b 100%) !important;">
+                <h3 class="fw-bold text-warning mb-3"><i class="fa-solid fa-eye me-2"></i>Visi Utama</h3>
+                <p class="fst-italic lh-lg text-light-50 fs-5" style="text-align: justify;">
+                    "Menjadikan Dewan Eksekutif Mahasiswa sebagai organisasi yang berkarakter, profesional, berwawasan global, inovatif, dan menjadi wadah utama yang adaptif dalam menyerap serta memperjuangkan aspirasi mahasiswa Universitas Panca Sakti Bekasi Kampus B."
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+ <section id="divisi" class="bg-white py-5 shadow-sm">
+    <div class="container py-4">
+        <h2 class="text-center fw-bold mb-2 text-primary" data-aos="fade-up">Struktur Divisi, Anggota & Program Kerja</h2>
+        <p class="text-center text-muted mb-5" data-aos="fade-up" data-aos-delay="100">Pilih divisi di bawah untuk melihat susunan kepengurusan dan program kerja unggulan.</p>
+        
+        <div class="row">
+            <div class="col-md-4 mb-4" data-aos="fade-right" data-aos-duration="800">
+                <div class="nav flex-column nav-pills shadow-sm p-3 bg-light rounded-4" id="v-pills-tab" role="tablist" aria-orientation="vertical">
+                    <button class="nav-link active text-start py-3 shadow-sm mb-2" id="tab-bph" data-bs-toggle="pill" data-bs-target="#content-bph" type="button" role="tab"><i class="fa-solid fa-users me-2"></i> Badan Pengurus Harian</button>
+                    <button class="nav-link text-start py-3 shadow-sm mb-2" id="tab-kominfo" data-bs-toggle="pill" data-bs-target="#content-kominfo" type="button" role="tab"><i class="fa-solid fa-bullhorn me-2"></i> Kominfo</button>
+                    <button class="nav-link text-start py-3 shadow-sm mb-2" id="tab-advokasi" data-bs-toggle="pill" data-bs-target="#content-litbang" type="button" role="tab"><i class="fa-solid fa-square-poll-vertical me-2"></i> Advokasi</button>
+                    <button class="nav-link text-start py-3 shadow-sm mb-2" id="tab-humas" data-bs-toggle="pill" data-bs-target="#content-humas" type="button" role="tab"><i class="fa-solid fa-globe me-2"></i> Humas</button>
+                    <button class="nav-link text-start py-3 shadow-sm mb-2" id="tab-pengmas" data-bs-toggle="pill" data-bs-target="#content-kewirausahaan" type="button" role="tab"><i class="fa-solid fa-hand-holding-heart me-2"></i> Kewirausahaan</button>
+                    <button class="nav-link text-start py-3 shadow-sm" id="tab-minat-bakat" data-bs-toggle="pill" data-bs-target="#content-minat-bakat" type="button" role="tab"><i class="fa-solid fa-gamepad me-2"></i> Minat & Bakat</button>
+                </div>
+            </div>
+            
+            <div class="col-md-8" data-aos="fade-left" data-aos-duration="800">
+                <div class="tab-content card card-3d shadow-sm p-4 bg-light" id="v-pills-tabContent">
+                    
+                    <div class="tab-pane fade show active" id="content-bph" role="tabpanel">
+    <h3 class="fw-bold text-dark mb-2">Badan Pengurus Harian (BPH)</h3>
+    <p class="text-muted">Inti pimpinan organisasi yang mengendalikan kebijakan, koordinasi utama, dan administrasi internal.</p>
+    <hr class="my-4">
+    
+    <div class="row">
+        <div class="col-md-6 mb-4">
+            <h5 class="fw-bold text-primary mb-3"><i class="fa-solid fa-star me-2"></i>Agenda Utama:</h5>
+            <div class="p-3 mb-3 proker-badge shadow-sm bg-white rounded-3">
+                <h6><strong>1. Rapat Koordinasi Bulanan</strong></h6>
+                <p class="small mb-0 text-muted">Monitoring berkala program kerja seluruh divisi dan evaluasi kinerja organisasi.</p>
+            </div>
+            <div class="p-3 mb-3 proker-badge shadow-sm bg-white rounded-3">
+                <h6><strong>2. Transparansi Finansial</strong></h6>
+                <p class="small mb-0 text-muted">Penyusunan dan publikasi laporan kas keuangan dwi-wulan secara berkala.</p>
+            </div>
+            <a href="bph.html" class="btn btn-primary btn-sm w-100 mt-2 py-2 fw-semibold">
+                <i class="fa-solid fa-arrow-right me-2"></i>Lihat Detail BPH
+            </a>
+        </div>
+
+        <div class="col-md-6 mb-4">
+            <h5 class="fw-bold text-primary mb-3"><i class="fa-solid fa-id-card me-2"></i>Susunan Pengurus Inti:</h5>
+            <div class="member-list shadow-sm">
+                <div class="member-item">
+                    <div class="member-avatar bg-primary text-white">K</div>
+                    <div><h6 class="mb-0 fw-bold">Zaenal Abidin</h6><small class="text-muted">Ketua Umum</small></div>
+                </div>
+                <div class="member-item">
+                    <div class="member-avatar bg-primary text-white">WK</div>
+                    <div><h6 class="mb-0 fw-bold">Nazwa Anisa Gunaefi</h6><small class="text-muted">Wakil Ketua Umum</small></div>
+                </div>
+                <div class="member-item">
+                    <div class="member-avatar bg-primary text-white">S</div>
+                    <div><h6 class="mb-0 fw-bold">Tia Aminarti</h6><small class="text-muted">Sekretaris Umum 1</small></div>
+                </div>
+                <div class="member-item">
+                    <div class="member-avatar bg-primary text-white">S</div>
+                    <div><h6 class="mb-0 fw-bold">Keisya Aulia</h6><small class="text-muted">Sekretaris Umum 2</small></div>
+                </div>
+                <div class="member-item">
+                    <div class="member-avatar bg-primary text-white">B</div>
+                    <div><h6 class="mb-0 fw-bold">Siti Nur Alwizah</h6><small class="text-muted">Bendahara Umum 1</small></div>
+                </div>
+                <div class="member-item">
+                    <div class="member-avatar bg-primary text-white">B</div>
+                    <div><h6 class="mb-0 fw-bold">Afra Elshintya Wulandari</h6><small class="text-muted">Bendahara Umum 2</small></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+                    <div class="tab-pane fade" id="content-kominfo" role="tabpanel">
+                        <h3 class="fw-bold text-dark mb-2">Divisi Komunikasi & Informasi</h3>
+                        <p class="text-muted">Wajah digital DEMA. Mengelola narasi media sosial, publikasi informasi, rilisan pers, dan dokumentasi.</p>
+                        <hr class="my-4">
+                        
+                        <div class="row">
+                            <div class="col-md-6 mb-4">
+                                <h5 class="fw-bold text-primary mb-3"><i class="fa-solid fa-star me-2"></i>Program Kerja:</h5>
+                                <div class="p-3 mb-3 proker-badge shadow-sm bg-white rounded-3">
+                                    <h6><strong>1. DEMA Hub & Web Portal</strong></h6>
+                                    <p class="small mb-0 text-muted">Pusat transparansi berita dan penyaluran aspirasi online mahasiswa.</p>
+                                </div>
+                                <div class="p-3 mb-3 proker-badge shadow-sm bg-white rounded-3">
+                                    <h6><strong>2. Podcast "Suara Mahasiswa"</strong></h6>
+                                    <p class="small mb-0 text-muted">Diskusi interaktif audio-visual membahas isu hangat seputar kampus.</p>
+                                </div>
+                                <a href="kominfo.html" class="btn btn-primary btn-sm w-100 mt-2 py-2 fw-semibold">
+                                    <i class="fa-solid fa-arrow-right me-2"></i>Lihat Detail Kominfo
+                                </a>
+                            </div>
+
+                            <div class="col-md-6 mb-4">
+                                <h5 class="fw-bold text-primary mb-3"><i class="fa-solid fa-id-card me-2"></i>Susunan Anggota:</h5>
+                                <div class="member-list shadow-sm">
+                                    <div class="member-item">
+                                        <div class="member-avatar">CK</div>
+                                        <div><h6 class="mb-0 fw-bold">Candra Kusumah</h6><small class="text-muted">Ketua Divisi</small></div>
+                                    </div>
+                                    <div class="member-item">
+                                        <div class="member-avatar">SG</div>
+                                        <div><h6 class="mb-0 fw-bold">Sahrul Gunawan</h6><small class="text-muted">Anggota</small></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane fade" id="content-litbang" role="tabpanel">
+                        <h3 class="fw-bold text-dark mb-2">Divisi Penelitian & Pengembangan (Advokasi)</h3>
+                        <p class="text-muted">Pusat riset dan analisis data objektif untuk mengevaluasi program kerja serta menjaring aspirasi krusial.</p>
+                        <hr class="my-4">
+                        
+                        <div class="row">
+                            <div class="col-md-6 mb-4">
+                                <h5 class="fw-bold text-primary mb-3"><i class="fa-solid fa-star me-2"></i>Program Kerja:</h5>
+                                <div class="p-3 mb-3 proker-badge shadow-sm bg-white rounded-3">
+                                    <h6><strong>1. Kampus Mendengar</strong></h6>
+                                    <p class="small mb-0 text-muted">Survei riset bulanan kepuasan mahasiswa atas fasilitas dan sistem akademik.</p>
+                                </div>
+                                <a href="advokasi.html" class="btn btn-primary btn-sm w-100 mt-2 py-2 fw-semibold">
+                                    <i class="fa-solid fa-arrow-right me-2"></i>Lihat Detail Advokasi
+                                </a>
+                            </div>
+
+                            <div class="col-md-6 mb-4">
+                                <h5 class="fw-bold text-primary mb-3"><i class="fa-solid fa-id-card me-2"></i>Susunan Anggota:</h5>
+                                <div class="member-list shadow-sm">
+                                    <div class="member-item">
+                                        <div class="member-avatar">WH</div>
+                                        <div><h6 class="mb-0 fw-bold">Wahyudi</h6><small class="text-muted">Ketua Divisi</small></div>
+                                    </div>
+                                    <div class="member-item">
+                                        <div class="member-avatar">MJ</div>
+                                        <div><h6 class="mb-0 fw-bold">Muhammad Jefri</h6><small class="text-muted">Anggota</small></div>
+                                    </div>
+                                    <div class="member-item">
+                                        <div class="member-avatar">ZR</div>
+                                        <div><h6 class="mb-0 fw-bold">Zaskia Ramadhani</h6><small class="text-muted">Anggota</small></div>
+                                    </div>
+                                    <div class="member-item">
+                                        <div class="member-avatar">TK</div>
+                                        <div><h6 class="mb-0 fw-bold">Tati Kurnianingsih</h6><small class="text-muted">Anggota</small></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4. HUMAS -->
+                    <div class="tab-pane fade" id="content-humas" role="tabpanel">
+                        <h3 class="fw-bold text-dark mb-2">Divisi Hubungan Masyarakat</h3>
+                        <p class="text-muted">Jembatan kolaborasi strategis antara DEMA dengan mahasiswa, alumni, instansi luar kampus, dan mitra eksternal.</p>
+                        <hr class="my-4">
+                        
+                        <div class="row">
+                            <!-- KOLOM PROGRAM KERJA (KIRI) -->
+                            <div class="col-md-6 mb-4">
+                                <h5 class="fw-bold text-primary mb-3"><i class="fa-solid fa-star me-2"></i>Program Kerja:</h5>
+                                <div class="p-3 mb-3 proker-badge shadow-sm bg-white rounded-3">
+                                    <h6><strong>1. Regional Networking Campaign</strong></h6>
+                                    <p class="small mb-0 text-muted">Studi banding, kolaborasi, dan aliansi strategis dengan BEM/DEMA lintas universitas.</p>
+                                </div>
+                                <div class="p-3 mb-3 proker-badge shadow-sm bg-white rounded-3">
+                                    <h6><strong>2. Sarasehan & Temu Alumni</strong></h6>
+                                    <p class="small mb-0 text-muted">Temu ramah sinergis bersama ikatan alumni guna pemetaan karir dan sharing session lulusan.</p>
+                                </div>
+                                <!-- Tombol Link Menuju Halaman Detail Humas -->
+                                <a href="humas.html" class="btn btn-primary btn-sm w-100 mt-2 py-2 fw-semibold">
+                                    <i class="fa-solid fa-arrow-right me-2"></i>Lihat Detail Humas
+                                </a>
+                            </div>
+
+                            <!-- KOLOM SUSUNAN ANGGOTA (KANAN) -->
+                            <div class="col-md-6 mb-4">
+                                <h5 class="fw-bold text-primary mb-3"><i class="fa-solid fa-id-card me-2"></i>Susunan Anggota:</h5>
+                                <div class="member-list shadow-sm">
+                                    <div class="member-item">
+                                        <div class="member-avatar">AYJ</div>
+                                        <div><h6 class="mb-0 fw-bold">Ahmad Yasin Jauhari</h6><small class="text-muted">Ketua Divisi</small></div>
+                                    </div>
+                                    <div class="member-item">
+                                        <div class="member-avatar">IN</div>
+                                        <div><h6 class="mb-0 fw-bold">Indriyani</h6><small class="text-muted">Anggota</small></div>
+                                    </div>
+                                    <div class="member-item">
+                                        <div class="member-avatar">AY</div>
+                                        <div><h6 class="mb-0 fw-bold">Anawawiyah</h6><small class="text-muted">Anggota</small></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="content-kewirausahaan" role="tabpanel">
+    <h3 class="fw-bold text-dark mb-2">Divisi Kewirausahaan</h3>
+    <p class="text-muted">Mengembangkan jiwa entrepreneur dan kemandirian finansial mahasiswa melalui inovasi bisnis.</p>
+    <hr class="my-4">
+    
+    <div class="row">
+        <div class="col-md-6 mb-4">
+            <h5 class="fw-bold text-primary mb-3"><i class="fa-solid fa-star me-2"></i>Program Kerja:</h5>
+            
+            <div class="p-3 mb-3 proker-badge shadow-sm bg-white rounded-3 border-start border-primary border-4">
+                <h6><strong>1. Bazar Kreatif Mahasiswa</strong></h6>
+                <p class="small mb-0 text-muted">Platform rutin untuk memasarkan produk inovatif dan UMKM mahasiswa agar lebih dikenal luas.</p>
+            </div>
+            
+            <div class="p-3 mb-3 proker-badge shadow-sm bg-white rounded-3 border-start border-primary border-4">
+                <h6><strong>2. Entrepreneur Workshop</strong></h6>
+                <p class="small mb-0 text-muted">Pelatihan bisnis intensif dengan praktisi untuk membantu mahasiswa merintis usaha dari nol.</p>
+            </div>
+
+            <a href="kewirausahaan.html" class="btn btn-primary btn-sm w-100 mt-2 py-2 fw-semibold">
+                <i class="fa-solid fa-arrow-right me-2"></i>Lihat Detail Kewirausahaan
+            </a>
+        </div>
+
+        <div class="col-md-6 mb-4">
+            <h5 class="fw-bold text-primary mb-3"><i class="fa-solid fa-id-card me-2"></i>Susunan Anggota:</h5>
+            <div class="member-list shadow-sm">
+                <div class="member-item">
+                    <div class="member-avatar">SF</div>
+                    <div><h6 class="mb-0 fw-bold">Siti Fatimah</h6><small class="text-muted">Ketua Divisi</small></div>
+                </div>
+                <div class="member-item">
+                    <div class="member-avatar">AS</div>
+                    <div><h6 class="mb-0 fw-bold">Aina Salsabila</h6><small class="text-muted">Anggota</small></div>
+                </div>
+                <div class="member-item">
+                    <div class="member-avatar">AK</div>
+                    <div><h6 class="mb-0 fw-bold">Ariel Khadavi</h6><small class="text-muted">Anggota</small></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+                    <div class="tab-pane fade" id="content-minat-bakat" role="tabpanel">
+    <h3 class="fw-bold text-dark mb-2">Minat & Bakat</h3>
+    <p class="text-muted">Wadah strategis DEMA untuk memfasilitasi, mengasah, dan menyalurkan potensi mahasiswa di bidang olahraga, seni, maupun penalaran.</p>
+    <hr class="my-4">
+    
+    <div class="row">
+        <div class="col-md-6 mb-4">
+            <h5 class="fw-bold text-primary mb-3"><i class="fa-solid fa-star me-2"></i>Agenda Utama:</h5>
+            <div class="p-3 mb-3 proker-badge shadow-sm bg-white rounded-3">
+                <h6><strong>1. Pancasakti E-Sports Tournament</strong></h6>
+                <p class="small mb-0 text-muted">Kompetisi game online antar mahasiswa untuk mengasah strategi dan kerja sama tim.</p>
+            </div>
+            <div class="p-3 mb-3 proker-badge shadow-sm bg-white rounded-3">
+                <h6><strong>2. Creative Content & Art Exhibition</strong></h6>
+                <p class="small mb-0 text-muted">Wadah apresiasi seni, fotografi, dan pembuatan konten kreatif bagi mahasiswa.</p>
+            </div>
+            <a href="minat_bakat.html" class="btn btn-primary btn-sm w-100 mt-2 py-2 fw-semibold">
+                <i class="fa-solid fa-arrow-right me-2"></i>Lihat Detail Minat & Bakat
+            </a>
+        </div>
+
+        <div class="col-md-6 mb-4">
+            <h5 class="fw-bold text-primary mb-3"><i class="fa-solid fa-id-card me-2"></i>Susunan Pengurus:</h5>
+            <div class="member-list shadow-sm">
+                <div class="member-item">
+                    <div class="member-avatar bg-primary text-white">F</div>
+                    <div><h6 class="mb-0 fw-bold">Fiki Fikal Febrian</h6><small class="text-muted">Ketua Divisi</small></div>
+                </div>
+                <div class="member-item">
+                    <div class="member-avatar bg-primary text-white">H</div>
+                    <div><h6 class="mb-0 fw-bold">Hilman Mulyana Sidik</h6><small class="text-muted">Anggota</small></div>
+                </div>
+                <div class="member-item">
+                    <div class="member-avatar bg-primary text-white">N</div>
+                    <div><h6 class="mb-0 fw-bold">Nia Handayani</h6><small class="text-muted">Anggota</small></div>
+                </div>
+                <div class="member-item">
+                    <div class="member-avatar bg-primary text-white">F</div>
+                    <div><h6 class="mb-0 fw-bold">Fazriyah Aulia Sari</h6><small class="text-muted">Anggota</small></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+
+    <section id="galeri" class="container my-5 py-5">
+    <h2 class="text-center fw-bold mb-5 text-primary" data-aos="fade-up">Galeri Acara Terkini</h2>
+    <div class="row justify-content-center">
+        <div class="col-lg-10" data-aos="zoom-in">
+            <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+                
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="5"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="6"></button>
+                </div>
+                
+                <div class="carousel-inner">
+                    
+                    <div class="carousel-item active">
+                        <img src="img/ketuanewdanlama.jpeg" class="d-block w-100" alt="Seminar Kebangsaan">
+                        <div class="carousel-caption">
+                            <h5 class="fw-bold text-warning">SERAH TERIMA JEBATAN</h5>
+                            <p>Serah Terima Jabatan Ketua Dema Sebelumnya Dengan Ketua Dema Yang Baru </p>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-item">
+                        <img src="img/Bukber.jpeg" class="d-block w-100" alt="Bakti Sosial">
+                        <div class="carousel-caption">
+                            <h5 class="fw-bold text-warning">Buka Bersama Dan Bakti Sosial</h5>
+                            <p>Berbagi Berkah, satukan Langkah, Kuatkan Ukhuwah</p>
+                        </div>
+                    </div>
+                    
+                    
+
+                    <div class="carousel-item">
+                        <img src="img/setijabbersama.jpeg" class="d-block w-100" alt="Nama Acara 4">
+                        <div class="carousel-caption">
+                            <h5 class="fw-bold text-warning">SERAH TERIMA JABATAN ANGGOTA DEMA 2023</h5>
+                            <p>Serah Terima Jabatan Anggota DEMA 2023 dan Foto Bersama, Menjadikan DEMA Lebih Baik Dari Sebelumya</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/kumpylmasjid.jpeg" class="d-block w-100" alt="Nama Acara 5">
+                        <div class="carousel-caption">
+                            <h5 class="fw-bold text-warning">RAPAT KERJA & SIDANG PLENO DEMA</h5>
+                            <p>Perumusan dan Pemantapan Program Kerja Strategis Demi Kemajuan Mahasiswa.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/berbagi.jpeg" class="d-block w-100" alt="Nama Acara 6">
+                        <div class="carousel-caption">
+                            <h5 class="fw-bold text-warning">DEMA PEDULI: PENGABDIAN MASYARAKAT</h5>
+                            <p>Bergerak Nyata, Menebar Manfaat, dan Mengabdi untuk Masyarakat.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/abiseminar.jpeg" class="d-block w-100" alt="Nama Acara 7">
+                        <div class="carousel-caption">
+                            <h5 class="fw-bold text-warning">SEMINAR NASIONAL & TALKSHOW INSPIRATIF</h5>
+                            <p>Mengembangkan Cakrawala Berpikir dan Jiwa Kritis Mahasiswa di Era Digital.</p>
+                        </div>
+                    </div>
+
+                </div>
+                
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Mengatur jarak lompatan scroll agar tidak tertutup navbar (asumsi tinggi navbar ± 80px) */
+    section {
+        scroll-margin-top: 90px; 
+    }
+</style>
+
+<section id="pencapaian" class="bg-light py-5">
+    <div class="container py-4">
+        <h2 class="text-center fw-bold mb-5 text-primary" data-aos="fade-up">Pencapaian & Angka Kunci</h2>
+        <div class="row g-4">
+            <div class="col-md-3 col-sm-6 text-center" data-aos="fade-up" data-aos-delay="100">
+                <div class="counter-card shadow-sm p-4 h-100">
+                    <div class="counter-number">15+</div>
+                    <div class="text-muted fw-medium mt-2">Program Kerja Sukses</div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 text-center" data-aos="fade-up" data-aos-delay="200">
+                <div class="counter-card shadow-sm p-4 h-100">
+                    <div class="counter-number">1.2k+</div>
+                    <div class="text-muted fw-medium mt-2">Mahasiswa Terlibat</div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 text-center" data-aos="fade-up" data-aos-delay="300">
+                <div class="counter-card shadow-sm p-4 h-100">
+                    <div class="counter-number">5+</div>
+                    <div class="text-muted fw-medium mt-2">Desa Mitra Binaan</div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 text-center" data-aos="fade-up" data-aos-delay="400">
+                <div class="counter-card shadow-sm p-4 h-100">
+                    <div class="counter-number">94%</div>
+                    <div class="text-muted fw-medium mt-2">Indeks Kepuasan Riset</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    section {
+        scroll-margin-top: 150px; /* Jarak aman dari navbar saat di-klik */
+    }
+    
+    #kontak {
+        /* Memaksa section kontak mengambil setidaknya 75% dari tinggi layar */
+        min-height: 80vh; 
+        display: flex;
+        align-items: center; /* Membuat kontennya berada pas di tengah secara vertikal */
+    }
+</style>
+
+<section id="kontak" class="bg-white py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-8 text-center" data-aos="fade-up">
+                <h2 class="fw-bold mb-3 text-primary">Hubungi DEMA UPS Bekasi</h2>
+                <p class="text-muted mb-5">Pintu aspirasi dan kemitraan terbuka lebar. Hubungi kami melalui kanal di bawah ini.</p>
+                
+                <div class="d-flex justify-content-center gap-4 flex-wrap">
+                    <a href="https://www.instagram.com/dem.psu?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="btn btn-outline-danger btn-lg rounded-pill px-4">
+                        <i class="fa-brands fa-instagram me-2"></i>@dema.upsbekasi
+                    </a>
+
+                    <a href="https://youtube.com/@pancasaktibekasi.kampusb?si=GlvjunlmLY1yyYg2" target="_blank" class="btn btn-outline-danger btn-lg rounded-pill px-4" style="border-color: #ff0000;">
+                        <i class="fa-brands fa-youtube me-2"></i>Panca Sakti Kampus B TV
+                    </a>
+
+                    <a href="https://wa.me/6289673659810?text=Halo%20DEMA%20UPS%20Bekasi,%20saya%20ingin%20menyampaikan%20aspirasi..." target="_blank" class="btn btn-outline-success btn-lg rounded-pill px-4">
+                        <i class="fa-brands fa-whatsapp me-2"></i>Hubungi Aspirasi
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="text-center py-4 mt-5">
+    <div class="container">
+        <p class="mb-1 fw-bold text-white">&copy; 2026 Dewan Eksekutif Mahasiswa - Universitas Panca Sakti Bekasi Kampus B </p>
+        <small class="text-muted">Kampus B Bekasi • Dikembangkan dengan dedikasi penuh.</small>
+    </div>
+</footer>
+    <!-- JavaScript Bootstrap, AOS & Custom Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
